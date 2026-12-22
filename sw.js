@@ -1,4 +1,4 @@
-const VERSION = 'e9c4f452046d6134e218'
+const VERSION = '650eed1573a2c4c82c9d'
 const FILES = ["assets/index-BlrASNBP.js","assets/index-C87VWVaN.css","icon-192.png","icon-512.png","index.html","manifest.webmanifest"]
 const root = new URL(self.registration.scope)
 const prefix = 'holon-inventory-shell:' + root.href + ':'
