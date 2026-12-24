@@ -1,5 +1,5 @@
-const VERSION = '579bc6b480a93827729a'
-const FILES = ["assets/index-B6ZcLpHw.css","assets/index-DkYRj1gD.js","icon-192.png","icon-512.png","index.html","manifest.webmanifest"]
+const VERSION = '45459bbba32172d62fd9'
+const FILES = ["assets/index-BYFSWOEl.css","assets/index-HDn02Qgk.js","icon-192.png","icon-512.png","index.html","manifest.webmanifest"]
 const root = new URL(self.registration.scope)
 const prefix = 'holon-inventory-shell:' + root.href + ':'
 const cacheName = prefix + VERSION
